@@ -10,5 +10,6 @@ For compiling wala/WALA, there are numerous requirements. The most notable is jd
 
 After doing this, it can be compiled using ```./gradlew compileJava```. Should this fail, you should check your java version. 
 
-TODO:
-Fix deprecation issues
+There are parameters for excluding execution steps in the gradle build process. The most notable of these is that of the ```-x test```, which excludes all tests. This is important as there is an ecj test that fails depending on the java version and version of WALA being run.
+
+When comparing the raw source code from the github repository to that of the docker image, it is important to note that they are in fact, not at all similar. They share some underlying structure, but they cannot be trivially compared on the surface.
